@@ -6,12 +6,12 @@ class Solution {
         Arrays.sort(nums);
 
         int missing = 1;
-
-        for (int i = 0; i < nums.length; i++) {
+int i = 0;
+        while ( i < nums.length) {
 
             if (nums[i] == missing) {
                 missing++;
-            }
+            } i++;
         }
 
         return missing;
